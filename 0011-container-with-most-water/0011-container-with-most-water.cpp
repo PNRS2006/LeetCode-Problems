@@ -1,14 +1,13 @@
 class Solution {
 public:
     int maxArea(vector<int>& h) {
-        int i=0,j=h.size()-1;
-        int c=INT_MIN;
-        while(i<j){
-            int k = min(h[i],h[j])*(j-i);
-            if(h[i]<h[j]) i++;
-            else j--;
-            c=max(c,k);
+        int l=0, r=h.size()-1, m=0;
+        while(l<r){
+            int k = min(h[l],h[r]);
+            m = max(m,(r-l)*k);
+            if(h[l]<=h[r]) l++;
+            else r--;
         }
-        return c;
+        return m;
     }
 };
