@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0054-spiral-matrix) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0143-reorder-list) |
 | [0870-advantage-shuffle](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0870-advantage-shuffle) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0143-reorder-list) |
 | [2197-replace-non-coprime-numbers-in-array](https://github.com/PNRS2006/LeetCode-Problems/tree/master/2197-replace-non-coprime-numbers-in-array) |
 ## Divide and Conquer
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0338-counting-bits) |
 | [0877-stone-game](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0877-stone-game) |
@@ -448,4 +452,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0836-rectangle-overlap](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/PNRS2006/LeetCode-Problems/tree/master/1401-circle-and-rectangle-overlapping) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/PNRS2006/LeetCode-Problems/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
