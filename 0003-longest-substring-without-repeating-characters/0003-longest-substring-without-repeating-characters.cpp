@@ -1,13 +1,13 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        vector<int>a(256,-1);
-        int l=0 , mi=0;
-        for(int i=0;i<s.size();i++){
-            if(a[s[i]]>=l) l = a[s[i]]+1;
-            a[s[i]] = i;
-            mi = max(mi,i-l+1);
+        unordered_map<char,int>m;
+        int l=0 , ma=0;
+        for(int r=0;r<s.size();r++){
+            if(m.find(s[r])!=m.end() && m[s[r]]>=l) l=m[s[r]]+1;
+            m[s[r]] = r;
+            ma = max(ma,r-l+1);
         }
-        return mi;
+        return ma;
     }
 };
